@@ -1,0 +1,7 @@
+job_id,customer_id,job_date,paper_sheets,ink_colour
+101,1,2025-03-01,120,black
+102,2,2025-03-04,500,vermilion
+103,1,2025-03-09,80,navy
+104,4,2025-03-15,40,black
+105,2,2025-03-20,250,gold
+106,2,2025-04-02,60,black
